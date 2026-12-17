@@ -44,11 +44,6 @@
   - Publishing a research project documentation on GitHub Pages.
   - Applying custom themes and layouts to enhance online documentation.
 
-## Conclusion
-
-- Review of Markdown's role in enhancing research efficiency and clarity.
-- Encouraging the integration of Markdown into daily research activities for improved documentation and dissemination.
-
 ## Additional Resources
 
 - Curated list of advanced Markdown tutorials, guides for GitHub Pages, and Jekyll resources for researchers.
@@ -430,5 +425,3 @@ Note: The rendering of these equations as formatted math will depend on your Mar
 - **Example Syntax:**
   - [^1]: First reference details. Example: Emma Jones, "Environmental Study," Nature Journal, May 2020, https://nature-journal.com/envstudy2020.
   - [^2]: Second reference details. Example: David Smith, "Climate Change Controversies," Science Daily, August 2019, https://sciencedaily.com/climatechange2019.
-
-

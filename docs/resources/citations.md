@@ -58,7 +58,3 @@ This document serves as a guide for managing citations and collecting research n
 
 - **Relevance to Our Project:**
   - ...
-
-## Conclusion
-
-This document facilitates efficient management of references and collaborative knowledge building for our project.
